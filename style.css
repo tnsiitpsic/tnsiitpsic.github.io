@@ -219,7 +219,7 @@ a:hover{
     width: 100%;
     gap: 2rem;
     display: grid;
-    grid-template-columns: min(200px) auto;
+    grid-template-columns: min(25%) auto;
 }
 .subsection_title{
     color: var(--vv-darkergreen);
@@ -268,7 +268,7 @@ a:hover{
 .edu li{
     margin-top: 2rem;
     display: grid;
-    grid-template-columns: min(200px) auto;
+    grid-template-columns: min(25%) auto;
 }
 .edu_year{
     display: grid;
