@@ -244,7 +244,14 @@ a:hover{
     color: var(--vv-ddarkgreen);
     gap: 16px;
     list-style: none;
+}
+.pubs li{
     font-weight: 400;
+    font-size: 1.8rem;
+}
+h5{
+    font-weight: 300;
+    font-size: 1.3rem;
 }
 .simple_list{
     gap: 16px;
@@ -271,6 +278,9 @@ a:hover{
 }
 .edu{
     list-style: none;
+}
+h4{
+    font-weight: 300;
 }
 .edu li{
     margin-top: 2rem;
@@ -309,6 +319,7 @@ a:hover{
 }
 .emph{
     font-weight: 300;
+    font-size: 1.8rem;
 }
 
 /*footer*/
