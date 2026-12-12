@@ -195,6 +195,7 @@ nav.menu{
 /*    padding: 24px;*/
     box-shadow: 0 2px 2px var(--vv-lightgreen);
     border: 1px solid var(--vv-lightgreen);
+    scroll-margin-top: 5rem;
 }
 .section{
     width: 100%;
@@ -240,7 +241,14 @@ nav.menu{
     color: var(--vv-ddarkgreen);
     gap: 16px;
     list-style: none;
+}
+.pubs li{
     font-weight: 400;
+    font-size: 1.8rem;
+}
+h5{
+    font-weight: 300;
+    font-size: 1.3rem;
 }
 .simple_list{
     gap: 16px;
@@ -280,6 +288,9 @@ nav.menu{
 }
 .edu_main{
     display: grid;
+}
+h4{
+    font-weight: 350;
 }
 .edu_aff{
     font-weight: 300;
