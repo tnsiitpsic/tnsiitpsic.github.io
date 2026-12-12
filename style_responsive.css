@@ -312,6 +312,7 @@ nav.menu{
     font-size: 1.2rem;
     color: var(--textcolorl);
     text-align: right;
+    padding-block: 0 1.5rem;
 }
 /* Responsive layout overrides — preserve the original profile header and palette. */
 .container {
